@@ -1,0 +1,9 @@
+.players__player-list :global {
+  @apply w-full flex-grow overflow-hidden rounded-t-lg bg-zinc-50 py-2;
+  .scrollbar {
+    @apply h-full max-h-[204px] min-h-[204px] overflow-y-auto rounded-lg border border-gray-300 lg:h-[272px] lg:min-h-[272px];
+  }
+  .form-input {
+    @apply border-none;
+  }
+}

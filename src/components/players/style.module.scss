@@ -1,0 +1,5 @@
+.players.drawer :global {
+  [class*='players__player-list'] {
+    @apply rounded-lg;
+  }
+}
